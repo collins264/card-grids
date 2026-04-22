@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'space grostesk', sans-serif;
+    background: #0a0a0f;
+    color: #fff;
+    padding: 4rem 1rem;
+}
+.container{
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.section-title{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+}
+.section-title span{
+    background: linear-gradient(90deg, #00f5a0,#00d9f5);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+.grids{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 2rem;
+    padding: 2rem 0;
+}
+.card{
+    
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0 0.3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    
+}
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0 0.5);
+
+}
+.symbol-area{
+    
+    padding: 3rem 1.5rem;
+    text-align: center;
+    font-size: 3rem;
+    color: #fff;
+    flex-shrink: 0;
+}
+.content-area{
+    background: #1a1a1a;
+    padding: 1.5rem;
+    color: #fff;
+    flex-grow: 1;
+}
+.content-area h3{
+    margin: 0 0 0.75rem 0;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #fff;
+}
+.content-area p{
+    margin: 0 0 1.5rem 0;
+    color: #b3b3b3;
+    font-size: 0.95rem;
+}
+.card-btn{
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    background: #2d2d2d;
+    color: #00f5a0;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+.card-btn:hover {
+    background: #00f5a0;
+    color: #1a1a1a;
+}
+@media (max-width: 1024px){
+    .grids{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .symbol-area{
+        padding: 2.5rem 1.5rem;
+        font-size: 2.5rem;
+    }
+}
+.site-footer{
+    background: #111;
+    border-top: 1px solid #2a2a2a;
+    padding: 1.5rem 0;
+    margin-top: 4rem;
+    text-align: center;
+}
+.site-footer p{
+    margin: 0;
+    color: #777;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+}
+.site-footer span{
+    color: #00f5a0;
+    font-weight: 600;
+}
+
+
